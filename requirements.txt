@@ -1,0 +1,2 @@
+# Core pipeline uses only the standard library.
+kafka-python>=2.0   # only needed for --source kafka
